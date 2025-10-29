@@ -1,0 +1,517 @@
+@charset "UTF-8";
+
+
+@media screen and (min-width: 376px) {
+
+    nav ul li .boxMenu {
+        width: 50%;
+        height: auto;
+        margin: 2%;
+
+    }
+
+    .imgLogo {
+        width: 50%;
+        height: auto;
+        margin: 2%;
+
+    }
+    .boxCard {
+        width: 50%;
+        height: auto;
+        margin: 2%;
+
+    }
+    .boxBannerEst {
+        width: 100%;
+        height: auto;
+    }
+    .boxCardCardapio {
+        width: 50%;
+        height: auto;
+        margin: 2%;
+
+    }
+    .imgCardCardapio {
+        width: 50%;
+        height: auto;
+        margin: 2%;
+
+    }
+
+}
+@media screen and (min-width: 576px) {
+
+    nav ul li a .boxMenu {
+        width: 50%;
+        height: auto;
+        margin: 1%;
+
+    }
+    .imgLogo {
+        width: 50%;
+        height: auto;
+        margin: 1%;
+
+    }
+    .boxBannerRot {
+        width: 50%;
+        height: auto;
+        margin: 1%;
+
+    }
+    .boxCard {
+        width: 50%;
+        height: auto;
+        margin: 1%; 
+
+    }
+    .boxCardCardapio {
+        width: 50%;
+        height: auto;
+        margin: 2%;
+
+    }
+    .imgCardCardapio {
+        width: 50%;
+        height: auto;
+        margin: 2%;
+
+    }
+    
+}
+@media screen and (min-width: 768px) {
+    nav ul li a .boxMenu {
+        width: 20%;
+        margin-right: 5%;
+        padding: 1%;
+
+    }
+    .imgLogo {
+        width: 20%;
+        margin-right: 5%;
+        padding: 1%;
+
+    }
+    .boxCard {
+        width: 20%;
+        margin-right: 5%;
+        padding: 1%;
+
+    }
+    .boxBannerRot {
+        width: 20%;
+        margin-right: 5%;
+        padding: 1%;
+
+    }
+    .boxCardCardapio {
+        width: 20%;
+        height: auto;
+        margin: 2%;
+
+    }
+    .imgCardCardapio {
+        width: 20%;
+        height: auto;
+        margin: 2%;
+
+    }
+}
+@media screen and (min-width: 992px) {
+    
+    nav ul li a .boxMenu {
+        width: 20%;
+        margin-right: 1%;
+        padding: 1%;
+
+    }
+    .imgLogo {
+        width: 20%; 
+        margin-right: 1%;
+        padding: 1%;
+
+    }
+    .boxBannerRot {
+        width: 20%;
+        margin-right: 1%;
+        padding: 1%;
+
+    }
+    .boxCard {
+        width: 20%;
+        margin-right: 1%;
+        padding: 1%;
+
+    }
+    .boxCardCardapio {
+        width: 20%;
+        height: auto;
+        margin: 2%;
+
+    }
+    .imgCardCardapio {
+        width: 20%;
+        height: auto;
+        margin: 2%;
+
+    }
+}
+@media screen and (min-width: 1200px) {
+      nav ul li a .boxMenu {
+        width: 25%;
+        margin-right: 1%;
+        padding: 1%;
+    }
+
+    .boxCard {
+        width: 25%;
+        margin-right: 1%;
+        padding: 1%;
+
+    }
+    .boxBannerRot {
+        width: 25%;
+        margin-right: 1%;
+        padding: 1%;
+
+    }
+    .boxCard {
+        width: 25%;
+        margin-right: 1%;
+        padding: 1%;
+
+    }
+    .boxCardCardapio {
+        width: 25%;
+        margin-right: 1%;
+        padding: 1%;
+
+    }
+    .imgCardCardapio {
+        width: 25%;
+        margin-right: 1%;
+        padding: 1%;
+    }
+}
+
+
+
+body {
+    background-image: url("../img/background2.png");
+}
+
+.wrapper {
+    margin: auto;
+    /*Centralizar*/
+    display: flex;
+    /*para transformar em blocos flexivel*/
+    flex-direction: row;
+    /* direção das caixas temos tambem em coluna > column */
+    flex-wrap: wrap;
+    /*quando utilizamos blocos eles ficam um do lado do outro mesmo que tenha tamanho toatal da tela, entao para resolver isso utilizamos o flex-wrap:wrap*/
+    justify-content: center;
+    /*alinhando os blocos na horizontal dentro do principal*/
+    align-items: center;
+    /*alinhando os blocos na vertical*/
+    width: 100%;
+    /*largura do principal*/
+    height: auto;
+    padding: 0px;
+    /*espaço entre as caixas e o principal*/
+    box-shadow: 0px 5px 15px #000000;
+    /*deslocamento lateral/delocamento vertical/espelhamento da sombra/cor*/
+
+
+}
+
+.boxLogo {
+    width: 10%;
+    height: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.boxMenu {
+    width: 90%;
+    height: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.boxBannerRot {
+    width: 100%;
+    height: 350px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-size: cover;
+    background-position: center;
+    transition: background-image 0.5s ease-in-out;
+    background-image: url("../img/banner/f2bab6575d1a838003ab28d0eaa40896.jpeg");
+    text-align: right;
+    /* Centralizar texto */
+    font-family: Eras ITC, Verdana, Geneva, Tahoma, sans-serif;
+    padding-top: 250px;
+    padding-right: 0px;
+    border-style: groove;
+    border-color: black;
+    border-radius: 10px;
+
+    &:hover {
+        background-image: url('../img/banner/bannertest2.jpg');
+        /* imagem ao passar o mouse */
+    }
+}
+
+.boxCard {
+    background-color: #020202f3;
+    width: 28%;
+    height: 250px;
+    margin: 1%;
+    border-radius: 10px;
+    text-align: center;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 0.7em;
+    line-height: 1.11;
+    color: white;
+    margin-top: 50px;
+    border-style: groove;
+    border-color: #000000;
+    border-radius: 10px;
+}
+
+.boxBannerEstatico {
+    width: 100%;
+    height: 800px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.boxRedeSocial {
+    width: 100%;
+    height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 1.2em;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+
+    ul {
+        padding: 5px;
+    }
+}
+
+
+
+footer {
+    width: 100%;
+    height: 50px;
+    color: white;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 1.1em;
+    line-height: 1.6;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+nav {
+    max-width: 100%;
+    height: 48px;
+
+    ul {
+        list-style: none;
+        margin: 0px;
+        padding: 0px;
+        text-align: center;
+
+        li {
+            display: inline-block;
+            /*blocos na mesma linha*/
+            margin-right: 10px;
+            /*distância entre os botoes*/
+
+            a {
+                padding: 15px;
+                text-decoration: none;
+                /*retirar a linha abaixo dos links normais*/
+                color: #ffffff;
+                display: block;
+                text-align: center;
+            }
+
+            :hover {
+                background-color: #bfbfbf;
+                color: #000000;
+                /*cor quando passar o mouse*/
+                transition: all .5s;
+                border-radius: 10px;
+                /*arredondado*/
+            }
+        }
+    }
+}
+
+.botaoColorido {
+    background-color: #bfbfbf;
+    border-radius: 5px;
+    color: #000000;
+}
+
+.imgLogo {
+    width: 100%;
+    height: 50px;
+}
+
+.imgCard {
+    width: 70%;
+    height: 200px;
+    margin-top: 10px;
+    border-color: black;
+    border-radius: 10px;
+
+}
+
+.imgBannerEstatico {
+    width: 100%;
+    height: 500px;
+    border-style: groove;
+    border-color: black;
+    border-radius: 10px;
+}
+
+
+
+.boxRedeSocial {
+    ul {
+
+        li {
+            text-decoration: none;
+            list-style: none;
+            display: inline-block;
+            margin-right: 5px;
+        }
+    }
+
+}
+
+.imgRedeSocial {
+    width: 100%;
+    height: 40px;
+}
+
+
+/*--------- CSS Pagina cardapio------*/
+
+.wrapper-cardapio {
+    margin: auto;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: stretch;
+    width: 100%;
+    height: auto;
+    padding: 0px;
+}
+
+.boxCardCardapio {
+    width: 23%; 
+    height: auto;
+    display: flex;
+    margin: 1%;
+    text-align: center;
+    color: white;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 1.1vw;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    box-sizing: border-box;
+}
+
+.imgCardCardapio {
+    width: 100%;
+    height: 180px; 
+    border-style: groove;
+    border-radius: 30px;
+    border-color: #000000;
+    object-fit: cover;
+}
+
+/*--------CSS pagina Sobre---------*/
+
+.boxCardSobre {
+    width: 50%;
+    height: 600px;
+    display: flex;
+    
+
+}
+
+.boxCardSobre2 {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    width: 40%;
+    height: 600px;
+
+    align-items: center;
+    justify-content: center;
+}
+
+.imgCardSobre{
+    width: 90%;
+
+}
+
+.imgCardSobre2 {
+    width: 85%;
+    height: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-style: groove;
+    border-color: white;
+    margin-right: 70px;
+    margin-left: 20px;
+}
+
+
+/*-----------------CSS pagina contato-----------*/
+
+.boxCardContato {
+    width: 40%; 
+    height: 600px;
+    display: flex;
+    margin: 2%;
+    align-items: center; 
+    justify-content: center; 
+}
+
+.boxCardContatoForm {
+    display: flex;
+    width: 40%;
+    height: auto;
+    border-radius: 10px;
+    align-items: center;
+    justify-content: center;
+    margin: 2%; 
+    color: white;
+}
+
+.tamanhoCardContato {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    object-fit: cover; 
+}
